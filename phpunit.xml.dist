@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<phpunit bootstrap="vendor/autoload.php"
+         colors="true"
+         testdox="true">
+    <testsuites>
+        <testsuite name="Sorted Linked List Test Suite">
+            <directory>./tests/</directory>
+            <exclude>./vendor/</exclude>
+        </testsuite>
+    </testsuites>
+    <source restrictWarnings="true">
+        <include>
+            <directory>./src</directory>
+        </include>
+    </source>
+</phpunit>
